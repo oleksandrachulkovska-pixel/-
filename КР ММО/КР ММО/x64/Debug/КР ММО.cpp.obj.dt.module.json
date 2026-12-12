@@ -1,0 +1,14 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "КР ММО\\x64\\Debug\\КР ММО.cpp.obj.dt.obj",
+            "outputs": [
+                "КР ММО\\x64\\Debug\\КР ММО.cpp.obj.dt.module.json",
+                "КР ММО\\x64\\Debug\\КР ММО.cpp.obj.dt.d.json"
+            ],
+            "requires": []
+        }
+    ]
+}
